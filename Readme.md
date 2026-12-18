@@ -39,6 +39,9 @@ This project aims to provide a centralized platform that simplifies course manag
 - Git
 - GitHub
 
+### Deployment 
+- Vercel
+
 ## Project Objectives
 
 - Simplify student course management.
